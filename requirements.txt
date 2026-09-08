@@ -1,0 +1,12 @@
+gradio>=5.0.0
+spaces>=0.30.0
+torch>=2.4.0
+diffusers>=0.31.0
+transformers>=4.45.0
+accelerate>=0.34.0
+sentencepiece
+huggingface_hub>=0.25.0
+imageio
+imageio-ffmpeg
+Pillow
+numpy
